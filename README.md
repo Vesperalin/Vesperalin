@@ -1,46 +1,39 @@
-<div align="center">
-  <h1><img src="/assets/hand.gif" width="40"/>Hi there!</h1>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="Klaudia Błażyczek, Frontend Developer, React and TypeScript" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-<div align="center">
-    <img src="/assets/coding.webp" width="360"/>
-</div>
+I build the part of the product people actually touch. For over four years that has meant React and TypeScript: interfaces that feel obvious to use, on top of code that stays easy to change.
 
-<p align="justify">
-I am a Frontend Software Engineer with experience in building modern, scalable web applications using React and TypeScript. I care deeply about performance, frontend architecture, and creating intuitive user experiences. I take ownership of code quality through testing and Agile collaboration. I am also interested in the practical applications of large language models (LLMs) in web development and beyond. In my free time, I am learning Next.js to broaden my skill set and grow across different areas of software development.
-</p>
+Lately I've been growing into fullstack with Node.js, so I can follow a feature from the database to the button. I work with AI coding agents every day, and I review everything they write before it ships.
 
-<div align="center">
-  <h2>🛠 My technology stack</h2>
-</div>
+### Tech I work with
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-plain.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux/RTK Query" alt="Redux/RTK Query" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jest/jest-plain.svg" title="Jest" alt="Jest" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vitest/vitest-original.svg" title="Vitest" alt="Vitest" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/styledcomponents/styledcomponents-original-wordmark.svg" title="StyledComponents" alt="StyledComponents" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" title="Tailwindcss" alt="Tailwindcss" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/antdesign/antdesign-original.svg" title="Antd" alt="Antd" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/eslint/eslint-original.svg" title="eslint" alt="eslint" width="40" height="40"/>&nbsp;
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,redux,tailwind,styledcomponents,materialui,html,css,jest,vitest,git,gitlab,pnpm&theme=dark&perline=16">
+  <img alt="React, TypeScript, JavaScript, Next.js, Vite, Redux, Tailwind CSS, styled-components, Material UI, HTML, CSS, Jest, Vitest, Git, GitLab, pnpm" src="https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,redux,tailwind,styledcomponents,materialui,html,css,jest,vitest,git,gitlab,pnpm&theme=light&perline=16">
+</picture>
 
-<div align="center">
-  <h2>📩 Contact me</h2>
-</div>
+Also: TanStack Query and Router, RTK Query, Testing Library, Playwright, MSW, Ant Design, daisyUI, i18next.
 
-<div>
-  <a href="https://www.linkedin.com/in/klaudia-b%C5%82a%C5%BCyczek-0054a5152">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="mailto:blazyczek.klaudia@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-  </a>
-</div>
+### Selected work
 
-<div align="center">
-  <h2>🧐 Check out my projects down below</h2>
-</div>
+**[Openora](https://github.com/blurifycom/openora)**  
+Open-source iGaming platform framework. I'm a core contributor: authentication, the support chat module with a swappable provider adapter, account tiers and the email module.  
+My commits are under my work account, [@klaudia-blazyczek-blurify](https://github.com/blurifycom/openora/commits?author=klaudia-blazyczek-blurify).
+
+**[Pathly](https://github.com/Vesperalin/Pathly)**  
+A PWA for hikers collecting the PTTK Mountain Tourist Badge: GPX import, point tracking and personal route catalogs.  
+Next.js, Supabase, Zod, next-intl, Vitest, Testing Library, Playwright.
+
+**[Nestumi](https://github.com/Vesperalin/Nestumi)**  
+A booking platform for 1:1 wellbeing sessions, built from the domain model up. Work in progress, and my fullstack playground.
+
+**[TraWell](https://github.com/Vesperalin/TraWell-frontend)**  
+Frontend of a ride-sharing app, built as my engineering thesis.  
+React, TypeScript, Material UI, React Query, Leaflet, Keycloak.
+
+### Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-klaudia--blazyczek-1E4F96?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/klaudia-blazyczek/)
+[![Email](https://img.shields.io/badge/Email-blazyczek.klaudia%40gmail.com-1E4F96?style=flat-square&logo=gmail&logoColor=white)](mailto:blazyczek.klaudia@gmail.com)
