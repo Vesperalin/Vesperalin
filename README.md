@@ -3,9 +3,11 @@
   <img alt="Klaudia Błażyczek, Software Engineer" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-I'm a software engineer and I've spent the last four years building web products with React, Next.js and TypeScript. Lately my work reaches further into the backend, and I build features in Node.js end to end, from the database to the UI.
+I've been building web products with React, Next.js and TypeScript since 2022, and these days I also ship backend features in Node.js.
 
-I aim for software that feels obvious to the people using it and stays easy to change for the people maintaining it. I work with AI coding agents every day, and I review everything they write before it ships.
+I like being close to the client: clarifying what we're building, suggesting better options before the code and demoing the results.
+
+I work daily with AI coding agents (Claude Code, subagents, MCP) and review everything they produce before it ships.
 
 ### Tech I work with
 
@@ -30,18 +32,18 @@ I aim for software that feels obvious to the people using it and stays easy to c
 ### Selected work
 
 **[Openora](https://github.com/blurifycom/openora)**  
-Open-source iGaming platform framework. I'm a core contributor: authentication, the support chat module with a swappable provider adapter, account tiers and the email module.  
+Open-source iGaming platform framework. I'm a core contributor: authentication, the support chat module with a swappable provider adapter, account tiers and the email module.<br/>
 My commits are under my work account, [@klaudia-blazyczek-blurify](https://github.com/blurifycom/openora/commits?author=klaudia-blazyczek-blurify).
 
 **[Pathly](https://github.com/Vesperalin/Pathly)**  
-A PWA for hikers collecting the PTTK Mountain Tourist Badge: GPX import, point tracking and personal route catalogs.  
+Web app for hikers collecting the PTTK Mountain Hiking Badge: GPX import, point tracking and custom route catalogs.<br/>
 Next.js, Supabase, Zod, next-intl, Vitest, Testing Library, Playwright.
 
 **[Nestumi](https://github.com/Vesperalin/Nestumi)**  
 A booking platform for 1:1 wellbeing sessions, built from the domain model up. Work in progress, and my fullstack playground.
 
 **[TraWell](https://github.com/Vesperalin/TraWell-frontend)**  
-Frontend of a ride-sharing app, built as my engineering thesis.  
+Frontend of a ride-sharing app, built as my engineering thesis.<br/>
 React, TypeScript, Material UI, React Query, Leaflet, Keycloak.
 
 ### Get in touch
