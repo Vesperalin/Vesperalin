@@ -7,7 +7,7 @@ I've been building web products with React, Next.js and TypeScript since 2022, a
 
 I like being close to the client: clarifying what we're building, suggesting better options before the code and demoing the results.
 
-I work daily with AI coding agents (Claude Code, subagents, MCP) and review everything they produce before it ships.
+I work daily with AI coding agents (e.g. Claude Code, Codex), with subagents and MCP, and review everything they produce before it ships.
 
 ### Tech I work with
 
